@@ -1,0 +1,397 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.MacEQ-arm64-apple-macosx16.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources",
+      "importPath" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/AudioDevices.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/MacEQApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/Presets.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ResponseCurve.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/RingBuffer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/SystemAudioTap.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "MacEQ",
+      "moduleOutputPath" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules/MacEQ.swiftmodule",
+      "objects" : [
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/AudioDevices.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ContentView.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQController.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQEngine.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQModel.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/MacEQApp.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/Presets.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ResponseCurve.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/RingBuffer.swift.o",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/SystemAudioTap.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.2",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "MacEQ_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-F",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "maceq_native"
+      ],
+      "outputFileMapPath" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/AudioDevices.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/MacEQApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/Presets.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ResponseCurve.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/RingBuffer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/SystemAudioTap.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules/MacEQ.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/AudioDevices.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ContentView.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQController.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQEngine.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQModel.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/MacEQApp.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/Presets.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ResponseCurve.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/RingBuffer.swift",
+        "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/SystemAudioTap.swift"
+      ],
+      "tempsPath" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "MacEQ" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "MacEQ",
+      "-package-name",
+      "maceq_native",
+      "-incremental",
+      "-c",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/AudioDevices.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ContentView.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQController.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQEngine.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQModel.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/MacEQApp.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/Presets.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ResponseCurve.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/RingBuffer.swift",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/SystemAudioTap.swift",
+      "-I",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.2",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "MacEQ_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-F",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "maceq_native",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "MacEQ" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ-entitlement.plist"
+    },
+    "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/AudioDevices.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/MacEQApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/Presets.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ResponseCurve.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/RingBuffer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/SystemAudioTap.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources"
+    },
+    "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/AudioDevices.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/MacEQApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/Presets.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ResponseCurve.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/RingBuffer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/SystemAudioTap.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.product/Objects.LinkFileList"
+    },
+    "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

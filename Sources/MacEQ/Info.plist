@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.nitya.maceq</string>
+    <key>CFBundleName</key>
+    <string>MacEQ</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>MacEQ needs to capture system audio to apply the parametric EQ.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>MacEQ captures system audio (not the microphone) to apply the parametric EQ.</string>
+</dict>
+</plist>

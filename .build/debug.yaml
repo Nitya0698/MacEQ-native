@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "MacEQ-arm64-apple-macosx16.0-debug.exe": ["<MacEQ-arm64-apple-macosx16.0-debug.exe>"]
+  "MacEQ-arm64-apple-macosx16.0-debug.module": ["<MacEQ-arm64-apple-macosx16.0-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<MacEQ-arm64-apple-macosx16.0-debug.exe>","<MacEQ-arm64-apple-macosx16.0-debug.module>"]
+  "test": ["<MacEQ-arm64-apple-macosx16.0-debug.exe>","<MacEQ-arm64-apple-macosx16.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ":
+    is-mutated: true
+commands:
+  "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ-entitlement.plist"]
+    description: "Write auxiliary file /Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ-entitlement.plist"
+
+  "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/AudioDevices.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ContentView.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQController.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQEngine.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQModel.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/MacEQApp.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/Presets.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ResponseCurve.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/RingBuffer.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/SystemAudioTap.swift"]
+    outputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources"]
+    description: "Write auxiliary file /Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources"
+
+  "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/AudioDevices.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ContentView.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQController.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQEngine.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQModel.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/MacEQApp.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/Presets.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ResponseCurve.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/RingBuffer.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/SystemAudioTap.swift.o"]
+    outputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.product/Objects.LinkFileList"
+
+  "/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<MacEQ-arm64-apple-macosx16.0-debug.exe>":
+    tool: phony
+    inputs: ["<MacEQ-arm64-apple-macosx16.0-debug.exe-CodeSigning>"]
+    outputs: ["<MacEQ-arm64-apple-macosx16.0-debug.exe>"]
+
+  "<MacEQ-arm64-apple-macosx16.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/AudioDevices.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ContentView.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQController.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQEngine.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQModel.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/MacEQApp.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/Presets.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ResponseCurve.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/RingBuffer.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/SystemAudioTap.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules/MacEQ.swiftmodule"]
+    outputs: ["<MacEQ-arm64-apple-macosx16.0-debug.module>"]
+
+  "C.MacEQ-arm64-apple-macosx16.0-debug.exe":
+    tool: shell
+    inputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/AudioDevices.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ContentView.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQController.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQEngine.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQModel.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/MacEQApp.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/Presets.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ResponseCurve.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/RingBuffer.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/SystemAudioTap.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.product/Objects.LinkFileList"]
+    outputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/MacEQ"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug","-o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ","-module-name","MacEQ","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_MacEQ_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.product/Objects.LinkFileList","-target","arm64-apple-macosx14.2","-Xlinker","-sectcreate","-Xlinker","__TEXT","-Xlinker","__info_plist","-Xlinker","Sources/MacEQ/Info.plist","-Xlinker","-add_ast_path","-Xlinker","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules/MacEQ.swiftmodule","-F","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xlinker","-rpath","-Xlinker","/Library/Developer/CommandLineTools/Library/Developer/Frameworks"]
+
+  "C.MacEQ-arm64-apple-macosx16.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ-entitlement.plist"]
+    outputs: ["<MacEQ-arm64-apple-macosx16.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/MacEQ"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ-entitlement.plist","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ"]
+
+  "C.MacEQ-arm64-apple-macosx16.0-debug.module":
+    tool: shell
+    inputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/AudioDevices.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ContentView.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQController.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQEngine.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/EQModel.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/MacEQApp.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/Presets.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/ResponseCurve.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/RingBuffer.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/SystemAudioTap.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources"]
+    outputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/AudioDevices.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ContentView.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQController.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQEngine.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/EQModel.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/MacEQApp.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/Presets.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/ResponseCurve.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/RingBuffer.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/SystemAudioTap.swift.o","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules/MacEQ.swiftmodule"]
+    description: "Compiling Swift Module 'MacEQ' (10 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","MacEQ","-emit-dependencies","-emit-module","-emit-module-path","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules/MacEQ.swiftmodule","-output-file-map","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/output-file-map.json","-incremental","-c","@/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/MacEQ.build/sources","-I","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx14.2","-enable-batch-mode","-index-store-path","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j10","-DSWIFT_PACKAGE","-DDEBUG","-module-cache-path","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","MacEQ_main","-color-diagnostics","-swift-version","5","-F","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","maceq_native"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Sources/MacEQ/","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Package.swift","/Users/nityasharma/Desktop/mac-eq/MacEQ-native/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+
